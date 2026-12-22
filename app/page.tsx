@@ -74,8 +74,8 @@ export default function AboutPage() {
           <div className="interests" aria-labelledby="interests-title">
             <h2 id="interests-title">Research interests</h2>
             <p>
-              Financial econometrics · High-frequency data · Nonparametric statistics ·
-              Functional time series · High-dimensional statistics
+              High-frequency data · Financial econometrics · Functional time series · Market
+              microstructure
             </p>
           </div>
 
