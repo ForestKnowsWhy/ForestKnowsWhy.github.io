@@ -42,10 +42,6 @@ const publications = [
 
 const workingPapers = [
   {
-    title: 'Temporal Dependence in Option Microstructure Noise',
-    authors: 'with Torben G. Andersen, Viktor Todorov, and Zhiyuan Zhang',
-  },
-  {
     title: 'The Intraday Correlation Pattern',
     authors: 'with Torben G. Andersen, Zhensi Tan, Viktor Todorov, and Zhiyuan Zhang',
     href: 'https://doi.org/10.2139/ssrn.7295718',
@@ -53,6 +49,10 @@ const workingPapers = [
   {
     title: 'A Flexible Functional Approach to Volatility Prediction',
     authors: 'with Tao Su, Zhensi Tan, and Zhiyuan Zhang',
+  },
+  {
+    title: 'Temporal Dependence in Option Microstructure Noise',
+    authors: 'with Torben G. Andersen, Viktor Todorov, and Zhiyuan Zhang',
   },
 ];
 
