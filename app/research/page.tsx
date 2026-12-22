@@ -54,6 +54,10 @@ const workingPapers = [
     title: 'Temporal Dependence in Option Microstructure Noise',
     authors: 'with Torben G. Andersen, Viktor Todorov, and Zhiyuan Zhang',
   },
+  {
+    title: 'When Does Liquidity Dry Up?',
+    authors: 'with Wenhao Cui',
+  },
 ];
 
 export default function ResearchPage() {
