@@ -41,11 +41,11 @@ export default function CvPage() {
             <h1>Academic trajectory</h1>
           </div>
           <div className="cv-actions">
-            <a className="primary-link" href="/Yingwen-Tan-CV.pdf" target="_blank">
+            <a className="primary-link" href="/Yingwen-Tan-CV.pdf?v=dbe40c91" target="_blank">
               View PDF CV
               <ArrowUpRight aria-hidden="true" size={16} strokeWidth={1.8} />
             </a>
-            <a className="secondary-link" href="/Yingwen-Tan-CV.pdf" download>
+            <a className="secondary-link" href="/Yingwen-Tan-CV.pdf?v=dbe40c91" download>
               <Download aria-hidden="true" size={15} strokeWidth={1.8} />
               Download
             </a>
