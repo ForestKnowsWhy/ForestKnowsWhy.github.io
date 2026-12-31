@@ -57,6 +57,7 @@ const workingPapers = [
   {
     title: 'When Does Liquidity Dry Up?',
     authors: 'with Wenhao Cui',
+    href: 'https://doi.org/10.2139/ssrn.7816278',
   },
 ];
 
