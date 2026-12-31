@@ -34,11 +34,6 @@ export function SiteFrame({ active, children }: { active: PageName; children: Re
         </div>
       </header>
       <main id="main-content">{children}</main>
-      <footer className="site-footer">
-        <div className="shell footer-inner">
-          <span>© {new Date().getFullYear()} Yingwen Tan</span>
-        </div>
-      </footer>
     </>
   );
 }
